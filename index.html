@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김채영의 갤러리</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cover Section -->
+    <header>
+        <div class="dot-bg"></div>
+        <div class="container">
+            <h1 class="cover-title">
+                김채영<br>
+                <span class="highlight-container">
+                    갤러리
+                    <div class="highlight-box"></div>
+                </span>
+            </h1>
+            <div class="cover-meta">
+                <span>PROJECTS 2026</span>
+                <span>/</span>
+                <span>로컬 개발 프로젝트</span>
+            </div>
+        </div>
+        <div class="vertical-line"></div>
+    </header>
+
+    <!-- Project Showcase -->
+    <section class="section-padding">
+        <div class="container">
+            <div style="margin-bottom: 80px;">
+                <h2 style="font-size: 3rem;">선택된 작업물</h2>
+                <p style="font-size: 1.2rem; opacity: 0.6;">실험적인 연구와 인터랙티브 시스템의 결합.</p>
+            </div>
+            
+            <div class="showcase-grid" id="apps-grid">
+                <!-- Wacky Lab Adventures (New) -->
+                <a href="https://wacky-lab-adventures.lovable.app" class="project-card" target="_blank" data-id="wacky-lab" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/wacky-lab.png" alt="Wacky Lab Adventures">
+                    </div>
+                    <div class="project-info">
+                        <h3>와키 랩 어드벤처</h3>
+                        <div class="project-tagline">과학 실험실의 비밀을 파헤치는 모험</div>
+                        <div class="project-category">어드벤처 / 퍼즐</div>
+                        <p class="project-desc">기발하고 엉뚱한 실험들이 가득한 연구소에서 벌어지는 흥미진진한 과학 어드벤처 게임입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">지금 플레이 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('wacky-lab')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 1 -->
+                <a href="https://cell-quest-codex.lovable.app" class="project-card" target="_blank" data-id="cell-quest" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/cell-quest.png" alt="Cell Quest Codex">
+                    </div>
+                    <div class="project-info">
+                        <h3>세포 구조 탐험대</h3>
+                        <div class="project-tagline">생명의 기본 단위, 세포 속 신비 탐험</div>
+                        <div class="project-category">교육용 / 인터랙티브</div>
+                        <p class="project-desc">현미경 너머의 세계를 탐험하며 세포의 각 기관과 기능을 시각적으로 학습하는 인터랙티브 가이드입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">지금 플레이 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('cell-quest')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 -->
+                <a href="https://plague-pals-quiz.lovable.app" class="project-card" target="_blank" data-id="pandemic-quiz" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/plague-quiz.png" alt="Plague Pals Quiz">
+                    </div>
+                    <div class="project-info">
+                        <h3>팬데믹 퀴즈</h3>
+                        <div class="project-tagline">지식으로 이겨내는 바이러스 서바이벌</div>
+                        <div class="project-category">퀴즈 / 서바이벌</div>
+                        <p class="project-desc">감염병에 대한 지식을 퀴즈로 풀며 끝까지 살아남아야 하는 생존형 에듀테인먼트 퀴즈 게임입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">자세히 보기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('pandemic-quiz')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 -->
+                <a href="https://cell-escape-builder.lovable.app" class="project-card" target="_blank" data-id="cell-escape" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/escape-builder.png" alt="Escape Builder">
+                    </div>
+                    <div class="project-info">
+                        <h3>세포미로 탈출</h3>
+                        <div class="project-tagline">세포 미로 속에서 펼쳐지는 극한의 탈출</div>
+                        <div class="project-category">어드벤처 / 퍼즐</div>
+                        <p class="project-desc">세포 내부의 복잡한 미로를 탐험하며 최적의 탈출 경로를 찾아야 하는 전략 퍼즐 게임입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">지금 플레이 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('cell-escape')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 -->
+                <a href="https://micro-guardian-escape.lovable.app" class="project-card" target="_blank" data-id="micro-guardian" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/escape-masters.png" alt="Escape Masters">
+                    </div>
+                    <div class="project-info">
+                        <h3>마이크로 가디언</h3>
+                        <div class="project-tagline">세포를 수호하는 마이크로 세계의 영웅</div>
+                        <div class="project-category">어드벤처 / RPG</div>
+                        <p class="project-desc">세포 속이라는 독특한 설정을 배경으로 다양한 퍼즐을 풀며 출구를 찾아가는 전략 어드벤처 게임입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">지금 플레이 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('micro-guardian')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 5 -->
+                <a href="https://explore-majors.lovable.app" class="project-card" target="_blank" data-id="major-explorer" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/explore-majors-new.jpg" alt="Explore Majors">
+                    </div>
+                    <div class="project-info">
+                        <h3>전공 탐색기</h3>
+                        <div class="project-tagline">나의 꿈과 적성에 맞는 최고의 전공 탐구</div>
+                        <div class="project-category">데이터 / 검색</div>
+                        <p class="project-desc">방대한 데이터를 기반으로 개인의 관심사에 최적화된 대학 전공 정보를 추천해주는 탐색 서비스입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">지금 플레이 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('major-explorer')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Project 6 -->
+                <a href="../점프게임/index.html" class="project-card" target="_blank" data-id="neon-jump" data-likes="0">
+                    <div class="project-img">
+                        <img src="assets/jump-game.png" alt="Neon Jump Game">
+                    </div>
+                    <div class="project-info">
+                        <h3>네온 점프</h3>
+                        <div class="project-tagline">화려한 네온 비주얼의 하드코어 아케이드</div>
+                        <div class="project-category">아케이드 / 그래픽</div>
+                        <p class="project-desc">지오메트리 대쉬 스타일의 고난도 물리 제어와 세련된 네온 비주얼이 결합된 하드코어 아케이드 게임입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">자세히 보기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('neon-jump')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    <!-- Scientific Exploration Section -->
+    <section class="section-padding" style="background-color: var(--light-gray);">
+        <div class="container">
+            <div style="margin-bottom: 80px;">
+                <h2 style="font-size: 3rem;">과학 탐구 전시</h2>
+                <p style="font-size: 1.2rem; opacity: 0.6;">아인슈타인의 상대성 이론과 시공간에 대한 깊이 있는 탐구 자료입니다.</p>
+            </div>
+            
+            <div class="showcase-grid" id="science-grid">
+                <!-- Infographic -->
+                <a href="unnamed.png" class="project-card" target="_blank" data-id="relativity-infographic" data-likes="0">
+                    <div class="project-img">
+                        <img src="unnamed.png" alt="Relativity Infographic">
+                    </div>
+                    <div class="project-info">
+                        <h3>상대성 이론 요약</h3>
+                        <div class="project-tagline">시공간의 혁명을 시각적으로 정리한 인포그래픽</div>
+                        <div class="project-category">디자인 / 인포그래픽</div>
+                        <p class="project-desc">특수 상대성 이론의 핵심 원리와 시간 지연, 길이 수축 등의 현상을 한눈에 이해할 수 있도록 구성했습니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">이미지 보기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('relativity-infographic')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Video -->
+                <a href="아인슈타인_파헤치기__현실을_재정의한_두_가지_규칙.mp4" class="project-card" target="_blank" data-id="einstein-video" data-likes="0">
+                    <div class="project-img">
+                        <img src="unnamed.png" alt="Physics Video" style="filter: brightness(0.4);">
+                        <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; pointer-events: none;">▶</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>아인슈타인 파헤치기</h3>
+                        <div class="project-tagline">현실을 재정의한 두 가지 규칙에 대한 심층 분석</div>
+                        <div class="project-category">영상 / 교육</div>
+                        <p class="project-desc">상대성 이론이 우리의 물리적 세계관을 어떻게 혁명적으로 바꾸어 놓았는지 설명하는 교육 영상입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">영상 재생 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('einstein-video')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Audio -->
+                <a href="빛의_속도를_위해_뒤틀린_시공간.m4a" class="project-card" target="_blank" data-id="warped-space-audio" data-likes="0">
+                    <div class="project-img" style="background-color: var(--deep-black); display: flex; align-items: center; justify-content: center;">
+                        <div style="color: var(--primary-yellow); font-size: 4rem;">♪</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>뒤틀린 시공간의 소리</h3>
+                        <div class="project-tagline">빛의 속도와 시공간 왜곡에 대한 오디오 탐구</div>
+                        <div class="project-category">오디오 / 팟캐스트</div>
+                        <p class="project-desc">빛의 속도에 가까워질 때 발생하는 기묘한 물리 현상들을 청각적 서사로 풀어낸 오디오 콘텐츠입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">오디오 듣기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('warped-space-audio')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- PDF -->
+                <a href="The_Observer_s_Blueprint.pdf" class="project-card" target="_blank" data-id="observer-blueprint" data-likes="0">
+                    <div class="project-img" style="background-color: #fff; display: flex; align-items: center; justify-content: center; border: 1px solid #ddd;">
+                        <div style="color: #d32f2f; font-size: 3rem; font-weight: 900;">PDF</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>관찰자의 청사진</h3>
+                        <div class="project-tagline">상대성 이론의 이론적 배경과 관찰자 시점 연구</div>
+                        <div class="project-category">문서 / 리포트</div>
+                        <p class="project-desc">관찰자의 측정 기준에 따라 달라지는 시간과 공간의 변화를 체계적으로 정리한 전문 연구 자료입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">문서 읽기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('observer-blueprint')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pandemic History Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div style="margin-bottom: 80px;">
+                <h2 style="font-size: 3rem;">팬데믹 역사 탐구</h2>
+                <p style="font-size: 1.2rem; opacity: 0.6;">인류의 역사를 바꾼 감염병의 기록과 생존을 위한 여정입니다.</p>
+            </div>
+            
+            <div class="showcase-grid" id="pandemic-grid">
+                <!-- Pandemic Infographic -->
+                <a href="unnamed.png" class="project-card" target="_blank" data-id="pandemic-infographic" data-likes="0">
+                    <div class="project-img">
+                        <img src="unnamed.png" alt="Pandemic History Infographic">
+                    </div>
+                    <div class="project-info">
+                        <h3>팬데믹의 역사와 생존 전략</h3>
+                        <div class="project-tagline">흑사병부터 스페인 독감까지, 인류의 응전 기록</div>
+                        <div class="project-category">디자인 / 인포그래픽</div>
+                        <p class="project-desc">감염병의 역사적 전환점과 미래 팬데믹 대응을 위한 '원 헬스(One Health)' 전략을 담은 시각 자료입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">이미지 보기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('pandemic-infographic')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Pandemic Video -->
+                <a href="끝나지_않는_전쟁__팬데믹의_역사.mp4" class="project-card" target="_blank" data-id="pandemic-video" data-likes="0">
+                    <div class="project-img">
+                        <img src="unnamed.png" alt="Pandemic Video" style="filter: brightness(0.4);">
+                        <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; pointer-events: none;">▶</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>끝나지 않는 전쟁: 팬데믹의 역사</h3>
+                        <div class="project-tagline">바이러스와 인류의 끊임없는 사투에 대한 기록</div>
+                        <div class="project-category">영상 / 다큐멘터리</div>
+                        <p class="project-desc">역사 속 주요 팬데믹 사건들을 조명하며, 인류가 어떻게 위기를 극복해왔는지 분석하는 다큐멘터리 영상입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">영상 재생 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('pandemic-video')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Pandemic Audio -->
+                <a href="인류의_욕망에_무임승차한_치명적인_병원체.m4a" class="project-card" target="_blank" data-id="pandemic-audio" data-likes="0">
+                    <div class="project-img" style="background-color: #1a1a1a; display: flex; align-items: center; justify-content: center;">
+                        <div style="color: #ff3333; font-size: 4rem;">📻</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>치명적인 병원체의 무임승차</h3>
+                        <div class="project-tagline">인류의 욕망과 감염병 확산의 상관관계 탐구</div>
+                        <div class="project-category">오디오 / 강연</div>
+                        <p class="project-desc">인류의 도시화와 환경 파괴가 어떻게 새로운 병원체의 출현을 가속화했는지 들려주는 심층 오디오 가이드입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">오디오 듣기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('pandemic-audio')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Pandemic PDF -->
+                <a href="The_Bio_Intelligence_Dossier.pdf" class="project-card" target="_blank" data-id="pandemic-dossier" data-likes="0">
+                    <div class="project-img" style="background-color: #f8f9fa; display: flex; align-items: center; justify-content: center; border: 1px solid #eee;">
+                        <div style="color: #2e7d32; font-size: 3rem; font-weight: 900;">BIO</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>바이오 인텔리전스 도시에</h3>
+                        <div class="project-tagline">생체 정보 보안과 차세대 방역 시스템 연구</div>
+                        <div class="project-category">문서 / 데이터</div>
+                        <p class="project-desc">미래 팬데믹 예방을 위한 생체 정보 수집 및 분석 체계에 대한 고찰을 담은 전문 연구 보고서입니다.</p>
+                        <div class="card-footer">
+                            <span class="view-link">문서 읽기 &rarr;</span>
+                            <button class="like-btn" onclick="event.preventDefault(); toggleLike('pandemic-dossier')">
+                                <span class="like-icon">♥</span> <span class="like-count">0</span>
+                            </button>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Closing -->
+    <footer>
+        <div class="container">
+            <div class="contact-info">새로운 프로젝트를 함께 시작할 준비가 되셨나요?</div>
+            <div style="font-size: 2rem; font-weight: 900; color: white;">HELLO@FUNSKATE7.COM</div>
+            <div class="footer-bottom">
+                &copy; 2026 김채영 갤러리. ALL RIGHTS RESERVED.
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Data structure for likes
+        let projectLikes = JSON.parse(localStorage.getItem('projectLikes')) || {};
+        let userLiked = JSON.parse(localStorage.getItem('userLiked')) || [];
+
+        function initLikes() {
+            document.querySelectorAll('.project-card').forEach(card => {
+                const id = card.dataset.id;
+                const count = projectLikes[id] || 0;
+                card.dataset.likes = count;
+                card.querySelector('.like-count').textContent = count;
+                
+                if (userLiked.includes(id)) {
+                    card.querySelector('.like-btn').classList.add('liked');
+                }
+            });
+            sortAllGrids();
+        }
+
+        function toggleLike(id) {
+            const card = document.querySelector(`.project-card[data-id="${id}"]`);
+            const btn = card.querySelector('.like-btn');
+            const countSpan = card.querySelector('.like-count');
+            
+            if (userLiked.includes(id)) {
+                // Unlike
+                userLiked = userLiked.filter(item => item !== id);
+                projectLikes[id] = (projectLikes[id] || 1) - 1;
+                btn.classList.remove('liked');
+            } else {
+                // Like
+                userLiked.push(id);
+                projectLikes[id] = (projectLikes[id] || 0) + 1;
+                btn.classList.add('liked');
+            }
+
+            localStorage.setItem('userLiked', JSON.stringify(userLiked));
+            localStorage.setItem('projectLikes', JSON.stringify(projectLikes));
+            
+            card.dataset.likes = projectLikes[id];
+            countSpan.textContent = projectLikes[id];
+            
+            sortAllGrids();
+        }
+
+        function sortAllGrids() {
+            sortGrid('apps-grid');
+            sortGrid('science-grid');
+            sortGrid('pandemic-grid');
+        }
+
+        function sortGrid(gridId) {
+            const grid = document.getElementById(gridId);
+            if (!grid) return;
+            
+            const cards = Array.from(grid.children);
+            cards.sort((a, b) => {
+                const likesA = parseInt(a.dataset.likes) || 0;
+                const likesB = parseInt(b.dataset.likes) || 0;
+                return likesB - likesA; // Descending
+            });
+            
+            // Re-append in order
+            cards.forEach(card => grid.appendChild(card));
+        }
+
+        // Initialize on load
+        window.onload = initLikes;
+    </script>
+
+</body>
+</html>
